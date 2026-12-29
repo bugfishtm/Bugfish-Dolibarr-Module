@@ -2,8 +2,8 @@
 
 ## 🔍 Overview
 
-> [!TIP]
-> No new features are currently planned for this project. However, users are welcome to create issues or feature requests, which will be reviewed and responded to within 1–3 weeks.
+> [!WARNING]
+> This module is archived and not actively maintained anoymore, the reason is we do not use dolibarr crm anymore and so we are not updating or testing this module anymore with newer Bugfish-Framework versions.
 
 > [!WARNING]
 > This module uses a deprecated version of the Bugfish Framework. Check the official repositories like https://github.com/bugfishtm/bugfish-framework for the latest version. Updating the framework may not be compatible with existing running systems.
